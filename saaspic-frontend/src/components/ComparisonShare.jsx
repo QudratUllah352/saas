@@ -1,14 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import useCopyLink from "@/lib/useCopyLink";
 
 export default function ComparisonShare({
   title,
   slug,
   siteUrl,
 }) {
-  const [copied, setCopied] = useState(false);
-
   const comparisonUrl =
     `${siteUrl}/comparisons/${encodeURIComponent(slug)}`;
 
@@ -18,21 +16,7 @@ export default function ComparisonShare({
   const encodedTitle =
     encodeURIComponent(title || "");
 
-  async function copyLink() {
-    try {
-      await navigator.clipboard.writeText(
-        comparisonUrl
-      );
-
-      setCopied(true);
-
-      setTimeout(() => {
-        setCopied(false);
-      }, 2000);
-    } catch {
-      setCopied(false);
-    }
-  }
+  const { copied, copyLink } = useCopyLink(comparisonUrl);
 
   return (
     <div className="comparison-share">

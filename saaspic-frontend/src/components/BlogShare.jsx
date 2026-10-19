@@ -1,14 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import useCopyLink from "@/lib/useCopyLink";
 
 export default function BlogShare({
     title,
     slug,
     siteUrl,
 }) {
-    const [copied, setCopied] = useState(false);
-
     const blogUrl = `${siteUrl}/blogs/${encodeURIComponent(slug)}`;
 
     const encodedUrl =
@@ -17,21 +15,7 @@ export default function BlogShare({
     const encodedTitle =
         encodeURIComponent(title || "");
 
-    async function copyLink() {
-        try {
-            await navigator.clipboard.writeText(
-                blogUrl
-            );
-
-            setCopied(true);
-
-            setTimeout(() => {
-                setCopied(false);
-            }, 2000);
-        } catch {
-            setCopied(false);
-        }
-    }
+    const { copied, copyLink } = useCopyLink(blogUrl);
 
     return (
         <div className="blog-share">

@@ -65,15 +65,6 @@ const globalSearch = async (req, res) => {
                 (category) => category._id
             );
 
-        console.log(
-            `Searching for "${query}"`
-        );
-
-        console.log(
-            "Matching categories:",
-            matchingCategoryIds.length
-        );
-
         // =========================================
         // 4. SEARCH DATABASE
         // =========================================

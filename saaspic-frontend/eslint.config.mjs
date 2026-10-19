@@ -10,6 +10,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Generated browser data is not application source.
+    "design-review/chrome-layout-profile/**",
   ]),
 ]);
 

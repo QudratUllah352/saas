@@ -1,14 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import useCopyLink from "@/lib/useCopyLink";
 
 export default function ReviewShare({
     title,
     slug,
     siteUrl,
 }) {
-    const [copied, setCopied] = useState(false);
-
     const reviewUrl =
         `${siteUrl}/reviews/${encodeURIComponent(slug)}`;
 
@@ -18,21 +16,7 @@ export default function ReviewShare({
     const encodedTitle =
         encodeURIComponent(title || "");
 
-    async function copyLink() {
-        try {
-            await navigator.clipboard.writeText(
-                reviewUrl
-            );
-
-            setCopied(true);
-
-            setTimeout(() => {
-                setCopied(false);
-            }, 2000);
-        } catch {
-            setCopied(false);
-        }
-    }
+    const { copied, copyLink } = useCopyLink(reviewUrl);
 
     return (
         <div className="review-share">
