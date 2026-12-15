@@ -72,3 +72,6 @@ node_modules/
 !.env.example
 *.log
 *.log.old
+# Local review files and backups
+design-review/
+migration-backups/
