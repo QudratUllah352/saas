@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "saaspic-backend": {
+      "root": "saaspic-backend",
+      "framework": "express"
+    },
+    "saaspic-frontend": {
+      "root": "saaspic-frontend",
+      "framework": "nextjs"
+    }
+  },
+  "rewrites": []
+}
