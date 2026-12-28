@@ -1,10 +1,10 @@
 SaaSpin UI Fix
 
 Replace:
-1. saaspic-frontend/src/app/globals.css
+1. frontend/src/app/globals.css
    with globals.css from this package.
 
-2. saaspic-frontend/src/app/page.js
+2. frontend/src/app/page.js
    with page.js from this package.
 
 What was fixed:

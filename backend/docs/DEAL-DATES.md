@@ -17,19 +17,19 @@ Existing Deal fields `startDate` and `endDate` are reused. No migration was run 
 
 Backend:
 
-- `saaspic-backend/models/Deal.js`.
-- `saaspic-backend/utils/dealDates.js` (new).
-- `saaspic-backend/controllers/dealController.js`, `dealSubmissionController.js`, `searchController.js`, `reviewController.js`, `aiReviewController.js`, `aiComparisonController.js`, `aiBlogController.js`.
-- `saaspic-backend/scripts/dealDates.test.js` (new).
+- `backend/models/Deal.js`.
+- `backend/utils/dealDates.js` (new).
+- `backend/controllers/dealController.js`, `dealSubmissionController.js`, `searchController.js`, `reviewController.js`, `aiReviewController.js`, `aiComparisonController.js`, `aiBlogController.js`.
+- `backend/scripts/dealDates.test.js` (new).
 
 Frontend:
 
-- `saaspic-frontend/src/lib/dealDates.js` (new).
-- `saaspic-frontend/src/components/OfferDatesFields.jsx`, `OfferTiming.jsx`, `offer-dates.css` (new).
-- `saaspic-frontend/src/components/DealCard.jsx`.
-- `saaspic-frontend/src/app/admin/deals/page.js`, `admin/deals/[id]/edit/page.js`, `admin/submissions/page.js`.
-- `saaspic-frontend/src/app/deals/page.js`, `deals/[slug]/page.js`, `reviews/[slug]/page.js`, `search/page.js`.
-- `saaspic-frontend/scripts/offerDates.test.cjs` (new).
+- `frontend/src/lib/dealDates.js` (new).
+- `frontend/src/components/OfferDatesFields.jsx`, `OfferTiming.jsx`, `offer-dates.css` (new).
+- `frontend/src/components/DealCard.jsx`.
+- `frontend/src/app/admin/deals/page.js`, `admin/deals/[id]/edit/page.js`, `admin/submissions/page.js`.
+- `frontend/src/app/deals/page.js`, `deals/[slug]/page.js`, `reviews/[slug]/page.js`, `search/page.js`.
+- `frontend/scripts/offerDates.test.cjs` (new).
 
 ## Verification
 

@@ -41,7 +41,7 @@ Admins can:
 
 Frontend directory:
 
-saaspic-frontend/
+frontend/
 
 Development URL:
 
@@ -61,7 +61,7 @@ http://localhost:3000
 
 Backend directory:
 
-saaspic-backend/
+backend/
 
 Development URL:
 
@@ -318,10 +318,10 @@ Admin pages must not be included in the sitemap.
 Keep frontend and backend separate.
 
 Frontend:
-saaspic-frontend/
+frontend/
 
 Backend:
-saaspic-backend/
+backend/
 
 Do not hardcode production URLs when an environment variable can be used.
 

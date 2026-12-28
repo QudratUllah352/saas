@@ -72,16 +72,6 @@ app.post("/api/deal-submissions", require("./middleware/loginRateLimit").createL
   limit: 20, windowMs: 60 * 60 * 1000, message: "Too many submissions. Please retry later.",
 }));
 
-// ============================================
-// HEALTH CHECK
-// ============================================
-
-app.get("/api/health", (req, res) => {
-  const ready = mongoose.connection.readyState === 1;
-  res.status(ready ? 200 : 503).json({
-    message: ready ? "SaaSpin API is ready" : "Database unavailable",
-  });
-});
 // Initialize once per Vercel instance; share the promise across requests.
 let databaseReady;
 
@@ -113,6 +103,16 @@ app.use(async (req, res, next) => {
       message: "Service temporarily unavailable",
     });
   }
+});
+// ============================================
+// HEALTH CHECK
+// ============================================
+
+app.get("/api/health", (req, res) => {
+  const ready = mongoose.connection.readyState === 1;
+  res.status(ready ? 200 : 503).json({
+    message: ready ? "SaaSpin API is ready" : "Database unavailable",
+  });
 });
 // ============================================
 // API ROUTES

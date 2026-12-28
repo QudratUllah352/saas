@@ -55,7 +55,7 @@ Generate a secret locally with a cryptographic generator and store it directly i
 
 ### Commands
 
-Frontend service root: `saaspic-frontend`
+Frontend service root: `frontend`
 
 ```text
 Install: npm ci
@@ -63,7 +63,7 @@ Build:   npm run build -- --webpack
 Start:   npm start
 ```
 
-Backend service root: `saaspic-backend`
+Backend service root: `backend`
 
 ```text
 Install: npm ci --omit=dev

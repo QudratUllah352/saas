@@ -15,8 +15,8 @@ Generated list fields stay arrays in state and in Save payloads. Existing textar
 - src/app/admin/products/new/page.js
 - src/app/admin/products/[id]/edit/page.js
 - scripts/productAISuggestions.test.cjs
-- ../saaspic-backend/controllers/aiProductController.js
-- ../saaspic-backend/scripts/aiProduct.test.js
+- ../backend/controllers/aiProductController.js
+- ../backend/scripts/aiProduct.test.js
 - PRODUCT-AI-ASSISTANT.md
 
 The existing authenticated AI endpoint, Gemini client/fallback, Product schema, CRUD controllers, and unrelated pages were preserved. The product prompt and response allowlist were extended only for explicitly documented integrations, strengths, and limitations.
