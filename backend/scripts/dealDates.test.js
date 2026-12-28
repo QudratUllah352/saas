@@ -7,7 +7,7 @@ const Deal = require('../models/Deal');
 const now = new Date('2026-10-09T12:00:00Z');
 const before = '2026-10-09T11:00:00Z';
 const after = '2026-10-09T13:00:00Z';
-const frontend = import('data:text/javascript;base64,' + Buffer.from(fs.readFileSync(path.join(__dirname, '../../saaspic-frontend/src/lib/dealDates.js'), 'utf8')).toString('base64'));
+const frontend = import('data:text/javascript;base64,' + Buffer.from(fs.readFileSync(path.join(__dirname, '../../frontend/src/lib/dealDates.js'), 'utf8')).toString('base64'));
 test('Optional dates and explicit time zone parsing', () => {
   for (const value of [undefined, null, '']) assert.equal(parseOfferDate(value, 'Date'), null);
   assert.equal(parseOfferDate('2026-10-09T17:00:00+05:00', 'Date').toISOString(), now.toISOString());

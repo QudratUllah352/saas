@@ -6,7 +6,7 @@ const mongoose = require('mongoose');
 const { categories, canonicalSlug } = require('../utils/categories');
 assert.equal(categories.length, 6);
 assert.equal(new Set(categories.map((item) => item.slug)).size, 6);
-assert.deepEqual(categories, JSON.parse(fs.readFileSync(path.join(__dirname, '../../saaspic-frontend/src/lib/categories.json'), 'utf8')));
+assert.deepEqual(categories, JSON.parse(fs.readFileSync(path.join(__dirname, '../../frontend/src/lib/categories.json'), 'utf8')));
 for (const category of categories) for (const alias of [category.name, category.slug, ...category.aliases]) assert.equal(canonicalSlug(alias), category.slug);
 assert.equal(canonicalSlug('finance'), 'finance');
 assert.equal(canonicalSlug('analytics'), 'analytics');

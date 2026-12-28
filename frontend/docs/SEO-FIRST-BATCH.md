@@ -43,7 +43,7 @@ References: [Next loading and status codes](https://nextjs.org/docs/app/api-refe
 
 ## Repeatable checks
 
-Run from `saaspic-frontend`, with the existing backend running:
+Run from `frontend`, with the existing backend running:
 
 ```powershell
 node --test scripts/siteUrl.test.mjs

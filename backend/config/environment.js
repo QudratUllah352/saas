@@ -1,6 +1,8 @@
 function frontendOrigin(env = process.env) {
+  const vercelHost = env.VERCEL_PROJECT_PRODUCTION_URL;
+  const configured = env.FRONTEND_URL || (vercelHost && `https://${vercelHost}`);
   let url;
-  try { url = new URL(env.FRONTEND_URL || (env.NODE_ENV === "production" ? "" : "http://localhost:3000")); }
+  try { url = new URL(configured || (env.NODE_ENV === "production" ? "" : "http://localhost:3000")); }
   catch { throw new Error("FRONTEND_URL must be a valid website origin."); }
   if (!/^https?:$/.test(url.protocol) || url.username || url.password || url.pathname !== "/" || url.search || url.hash) {
     throw new Error("FRONTEND_URL must be an HTTP(S) origin without credentials, path, query or fragment.");

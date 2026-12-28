@@ -4,7 +4,7 @@ The six main categories, in order, are AI Tools (`ai-tools`), SEO & Marketing (`
 
 ## Database migration
 
-Applied to the configured MongoDB database on October 9, 2026. The transaction renamed existing categories in place, preserving all eight category IDs. Finance and Analytics were retained with `isMain: false`; the six requested categories have `isMain: true`. No records were deleted or duplicated. A local Extended JSON snapshot of categories and category references is in `saaspic-backend/migration-backups/`.
+Applied to the configured MongoDB database on October 9, 2026. The transaction renamed existing categories in place, preserving all eight category IDs. Finance and Analytics were retained with `isMain: false`; the six requested categories have `isMain: true`. No records were deleted or duplicated. A local Extended JSON snapshot of categories and category references is in `backend/migration-backups/`.
 
 All collections were checked for direct category relationships. Products, deals, reviews, and comparisons each contained zero records in this configured database. All three deal submissions were preserved and their category text migrated from AI to AI Tools. Finance and Analytics had no relationships, so no existing records require manual reassignment. Future Finance or Analytics records must be assigned individually rather than mapped automatically.
 
@@ -22,7 +22,7 @@ Admin product forms and the public submission form already read `/api/categories
 
 Production frontend build passed. Backend JavaScript syntax checks, definition/alias tests, database checks, and category API output checks passed. Lint passed for the changed components and category helper. Full lint of the two touched pages reports eight existing issues (seven HTML navigation links and one unescaped apostrophe); those unrelated lines were left unchanged.
 
-Run from `saaspic-backend`:
+Run from `backend`:
 
 ```powershell
 node scripts/migrateCategories.js # read-only audit

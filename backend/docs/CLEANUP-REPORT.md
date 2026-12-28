@@ -2,13 +2,13 @@
 
 ## Changes and evidence
 
-- Removed `saaspic-frontend/src/app/page.module.css`: unimported Next starter CSS, including its mobile, hover and dark-mode rules. Checked application imports and repository references; CSS Modules require an import to apply these locally scoped selectors.
-- Removed `saaspic-frontend/src/components/DealsHeader.jsx`: no imports or references outside its definition. Kept the global deals selectors because other markup can use them.
+- Removed `frontend/src/app/page.module.css`: unimported Next starter CSS, including its mobile, hover and dark-mode rules. Checked application imports and repository references; CSS Modules require an import to apply these locally scoped selectors.
+- Removed `frontend/src/components/DealsHeader.jsx`: no imports or references outside its definition. Kept the global deals selectors because other markup can use them.
 - Consolidated identical clipboard state, copy handler, failure behavior and two-second reset from `ReviewShare.jsx`, `BlogShare.jsx` and `ComparisonShare.jsx` into `src/lib/useCopyLink.js`. Share URLs, markup, labels and classes are unchanged.
 - Removed unused `useRouter` import and hook call from `src/app/reset-password/page.js`. The router value had no reads or navigation calls.
-- Removed two diagnostic `console.log` calls from `saaspic-backend/controllers/searchController.js`. Search queries, category lookup, responses and error logging are unchanged.
-- Updated `saaspic-frontend/eslint.config.mjs` to exclude the generated `design-review/chrome-layout-profile` tree, which the baseline lint command scanned as JavaScript source. Review scripts remain linted.
-- Added read-only `saaspic-frontend/scripts/cleanup-audit.cjs` to reproduce source-size totals and detect exact duplicate declarations within rules. Uses the already installed PostCSS tooling; no packages installed or removed.
+- Removed two diagnostic `console.log` calls from `backend/controllers/searchController.js`. Search queries, category lookup, responses and error logging are unchanged.
+- Updated `frontend/eslint.config.mjs` to exclude the generated `design-review/chrome-layout-profile` tree, which the baseline lint command scanned as JavaScript source. Review scripts remain linted.
+- Added read-only `frontend/scripts/cleanup-audit.cjs` to reproduce source-size totals and detect exact duplicate declarations within rules. Uses the already installed PostCSS tooling; no packages installed or removed.
 
 ## Measurements
 

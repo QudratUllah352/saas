@@ -9,11 +9,11 @@ and administration platform.
 Before making significant changes, read:
 
 - PROJECT.md.txt
-- ../saaspic-frontend/docs/DESIGN_SYSTEM.md
+- ../frontend/docs/DESIGN_SYSTEM.md
 - docs/ARCHITECTURE.md
 - docs/DATABASE.md
 - docs/API.md
-- ../saaspic-frontend/docs/SEO.md
+- ../frontend/docs/SEO.md
 - docs/SECURITY.md
 
 Do not assume functionality that is not documented or present
@@ -25,11 +25,11 @@ in the existing code.
 
 Frontend:
 
-saaspic-frontend/
+frontend/
 
 Backend:
 
-saaspic-backend/
+backend/
 
 Do not mix frontend and backend responsibilities.
 
@@ -101,7 +101,7 @@ Do not remove functionality unless specifically requested.
 
 Follow:
 
-../saaspic-frontend/docs/DESIGN_SYSTEM.md
+../frontend/docs/DESIGN_SYSTEM.md
 
 SaaSpin should maintain one consistent visual identity.
 

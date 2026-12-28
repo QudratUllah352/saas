@@ -1,7 +1,8 @@
 // Shared by Next configuration and server metadata. Never include secret values in errors.
 export function resolveSiteUrl(env = process.env) {
   const production = env.NODE_ENV === "production";
-  const value = env.SITE_URL?.trim();
+  const vercelHost = env.VERCEL_PROJECT_PRODUCTION_URL;
+  const value = env.SITE_URL?.trim() || (vercelHost && `https://${vercelHost}`);
   if (!value && production) {
     throw new Error("SITE_URL is required for production. Set it to the public HTTPS website origin.");
   }

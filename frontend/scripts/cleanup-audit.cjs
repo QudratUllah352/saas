@@ -1,4 +1,4 @@
-// Read-only inventory; run from saaspic-frontend. No selector is automatically purged.
+// Read-only inventory; run from frontend. No selector is automatically purged.
 const fs = require('node:fs');
 const path = require('node:path');
 const postcss = require('postcss');

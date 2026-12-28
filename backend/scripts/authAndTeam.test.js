@@ -18,7 +18,7 @@ async function runTests() {
   console.log("=== STARTING SAASPIN AUTH & TEAM AUTOMATED TESTS ===");
   
   if (!process.env.MONGODB_URI) {
-    console.error("MONGODB_URI not found in saaspic-backend/.env");
+    console.error("MONGODB_URI not found in backend/.env");
     process.exit(1);
   }
 

@@ -20,7 +20,7 @@ External services such as Gemini are accessed by the backend only.
 
 Directory:
 
-saaspic-frontend/
+frontend/
 
 Technology:
 
@@ -44,7 +44,7 @@ NEXT_PUBLIC_API_URL
 
 Directory:
 
-saaspic-backend/
+backend/
 
 Technology:
 

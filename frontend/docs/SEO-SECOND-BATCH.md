@@ -58,7 +58,7 @@ Google's [review guidance](https://developers.google.com/search/docs/specialty/e
 
 ## Checks
 
-From `saaspic-frontend`, with the backend and frontend running:
+From `frontend`, with the backend and frontend running:
 
 ```powershell
 node --test scripts/siteUrl.test.mjs
@@ -83,12 +83,12 @@ Remaining external checks: deployed Rich Results Test, Search Console canonical/
 
 ## Files changed in this batch
 
-- `saaspic-frontend/src/app/page.js`: branded title, factual homepage Organization, inventory counts and Next page links.
-- `saaspic-frontend/src/app/deals/page.js`: category/search metadata, canonical/noindex policy, validated parameters, category-aware H1 and search accessible name.
-- `saaspic-frontend/src/app/deals/[slug]/page.js`: deal-specific description/H1, breadcrumb/category link and removal of repeated summary.
-- `saaspic-frontend/src/app/reviews/[slug]/page.js`: breadcrumbs, category/offer/alternative discovery links, alternative logo alt fallback.
-- `saaspic-frontend/src/components/Hero.jsx`: remove unsupported social proof, verification/expertise claims and permanent-free promise.
-- `saaspic-frontend/src/components/ReviewCard.jsx` and `src/app/globals.css`: heading hierarchy and corresponding appearance selectors; avoid synthesizing missing ratings.
+- `frontend/src/app/page.js`: branded title, factual homepage Organization, inventory counts and Next page links.
+- `frontend/src/app/deals/page.js`: category/search metadata, canonical/noindex policy, validated parameters, category-aware H1 and search accessible name.
+- `frontend/src/app/deals/[slug]/page.js`: deal-specific description/H1, breadcrumb/category link and removal of repeated summary.
+- `frontend/src/app/reviews/[slug]/page.js`: breadcrumbs, category/offer/alternative discovery links, alternative logo alt fallback.
+- `frontend/src/components/Hero.jsx`: remove unsupported social proof, verification/expertise claims and permanent-free promise.
+- `frontend/src/components/ReviewCard.jsx` and `src/app/globals.css`: heading hierarchy and corresponding appearance selectors; avoid synthesizing missing ratings.
 - New `Breadcrumbs.jsx`, `Breadcrumbs.module.css`, `JsonLd.jsx`: visible navigation and matching escaped server-rendered schema.
 - New `scripts/check-seo-content.mjs`: read-only rendered SEO/schema/link checks.
 - New `docs/APIFY-REVIEW-PROPOSED-DRAFT.md` and this report: unpublished source-backed draft, article ideas, findings and editorial priorities.
